@@ -29,16 +29,20 @@ footer{border-top:1px solid #d2d6de;color:#494f60;font-size:.95rem}
 <header><div class="wrap">
 <p>Zomplant Apps · Visual Tape Measure Calculator</p>
 <h1>Privacy Policy</h1>
-<div>Effective <time datetime="2026-12-22">December 22, 2026</time> · Android version 1.0</div>
+<div>Effective <time datetime="2026-12-22">December 22, 2026</time> · Android version 1.0.1 (build 2)</div>
 </div></header>
 <main class="wrap">
 <p class="lead">Visual Tape Measure Calculator works offline. Your voice and measurements are processed on your Android device. You can use the keypad without granting microphone access.</p>
 <h2>Voice input</h2>
 <p>When you tap or hold the microphone button, the app requests Android microphone permission if needed. It uses microphone audio to recognize US English measurements and commands. Holding and releasing the button lets you pause between entries.</p>
 <p>The built-in Vosk speech recognizer processes audio in memory. The app uses the recognized words to update the calculation and respond to commands. It does not save audio recordings or keep a transcript history. It does not send audio or recognized words to Zomplant Apps, Vosk or an online speech service.</p>
+<h2>When listening stops in version 1.0.1</h2>
+<p>Tap once for a single voice entry. Hold and release for two measurements. In this mode the app can keep listening during pauses until you finish the pair or the session times out. In either mode, tap the microphone button again to stop listening.</p>
+<p>Version 1.0.1 fixes a problem that could leave the microphone active after you tapped Stop. The app now explicitly stops the Android recorder and releases it when a recording ends, including after cancellation, a timeout or a recognition error. A new recording waits for the previous recorder to finish closing.</p>
+<p>The app cancels listening when you open Keypad, Repeat or the privacy policy. It also cancels listening when Android stops the calculator window in the background.</p>
 <aside aria-labelledby="notice">
-<h2 id="notice">Microphone notice for version 1.0</h2>
-<p>During Android emulator testing, a microphone session sometimes stayed active after the Stop control was tapped and the app appeared idle. The app’s display alone may not tell you whether the microphone has been released.</p>
+<h2 id="notice">If you still use version 1.0 (build 1)</h2>
+<p>In tests of version 1.0 on an Android emulator, a microphone session sometimes stayed active after the Stop control was tapped and the app appeared idle. Update to version 1.0.1 when available. If you are unsure whether the microphone is active, check Android’s microphone indicator or privacy controls where available.</p>
 <p>To stop access, open Android Settings, choose Apps, then Visual Tape Measure Calculator and select <strong>Force stop</strong>. To prevent further access, open the app’s <strong>Permissions</strong>, choose <strong>Microphone</strong> and select <strong>Don’t allow</strong>. You can continue using the keypad. Setting names may vary by device.</p>
 </aside>
 <h2>Measurements and local storage</h2>
@@ -50,7 +54,7 @@ footer{border-top:1px solid #d2d6de;color:#494f60;font-size:.95rem}
 <p>The calculator does not request internet access. It has no user accounts, ads, analytics SDKs or third-party tracking. Zomplant Apps does not receive, sell or share your calculator entries, voice data or device identifiers through this app. There is no server-side calculator history or account to delete.</p>
 <p>Android may display the app in Recents and keep system diagnostics, including local error logs. If you enable a screen reader, Android accessibility services can receive announcements of recognized words, selections and results. Your device and accessibility settings control those services.</p>
 <p>Google Play handles purchases, installation and updates separately under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. The calculator does not receive your payment card information.</p>
-<p>This policy page is hosted by GitHub Pages. When you visit it, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This page uses no analytics scripts or tracking pixels.</p>
+<p>In version 1.0.1, the <strong>Privacy policy</strong> link opens this page in your browser. The link contains no measurements or voice data. Viewing the page requires an internet connection. GitHub Pages hosts this page. When you visit it, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This page uses no analytics scripts or tracking pixels.</p>
 <h2>Contact and privacy requests</h2>
 <p>Email Zomplant Apps at <a href="mailto:ZomplantApps@mail.com">ZomplantApps@mail.com</a> with privacy questions or requests to delete support correspondence. If you contact us, we receive your email address and the details you choose to send. Support email is separate from app storage. Clearing the app does not erase email you sent. Ask us to remove a message by identifying the address you sent it from and the date. Please do not include recordings or sensitive information.</p>
 <p>If our practices change, we will update this page and its effective date.</p>
